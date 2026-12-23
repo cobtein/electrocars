@@ -101,7 +101,6 @@ header.masthead { justify-content: flex-end; }
 }
 .hero-copy { position: relative; z-index: 1; }
 .hero-description { max-width: 46rem; margin: 1rem auto .45rem; font-size: clamp(1.0625rem, 1.5vw, 1.3rem); color: var(--muted); }
-.hero-meta { font-size: clamp(1rem, 1.25vw, 1.125rem); color: var(--muted); }
 .cta-text, .text-button {
   display: inline-flex;
   align-items: center;
