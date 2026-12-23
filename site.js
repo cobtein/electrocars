@@ -47,9 +47,9 @@ form.addEventListener("submit", (event) => {
   if (form.hidden) return;
 
   const fields = [
-    [guestName, nameError, guestName.value.trim() ? "" : "Введите имя."],
-    [email, emailError, email.validity.valid ? "" : "Введите e-mail в формате name@example.com."],
-    [consent, consentError, consent.checked ? "" : "Подтвердите, что готовы проверить форму."]
+    [guestName, nameError, guestName.value.trim() ? "" : "Укажите имя, например Анна."],
+    [email, emailError, email.validity.valid ? "" : "Проверьте адрес почты. Пример — anna@example.com."],
+    [consent, consentError, consent.checked ? "" : "Поставьте галочку, чтобы подтвердить пробную запись."]
   ];
 
   for (const [field, error, message] of fields) {
@@ -72,7 +72,7 @@ form.addEventListener("submit", (event) => {
 document.querySelector("#cancel-registration").addEventListener("click", () => {
   result.hidden = true;
   form.hidden = false;
-  status.textContent = "Пробная запись отменена.";
+  status.textContent = "Пробная запись отменена. Можно заполнить форму заново.";
   recordDemoEvent("registration_demo_cancel");
   guestName.focus();
 });
